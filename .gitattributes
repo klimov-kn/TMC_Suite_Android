@@ -14,3 +14,6 @@
 *.ttf   binary
 *.apk   binary
 *.aab   binary
+
+# --- .tpl — задания TMC Suite, а не шаблоны Go: в статистике языков не учитываются ---
+*.tpl  -linguist-detectable
